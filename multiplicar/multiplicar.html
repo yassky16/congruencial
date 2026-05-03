@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generador Congruencial Multiplicativo</title>
+  <link rel="stylesheet" href="multiplicar.css">
+</head>
+<body>
+  <div class="boton" >
+    <button type="button" onclick="window.location.href = '../index.html'" >Menu</button>
+  </div>
+  <h1>Generador Congruencial Multiplicativo</h1>
+  <form id="form">
+    <form id="form">
+  
+    <label>Semilla: 
+      <input type="number" id="x0" placeholder="(X0)" required>
+    </label><br>
+    
+    <label>Multiplicador: 
+      <input type="number" id="a" placeholder="(a)" required>
+    </label><br>
+    
+    <label>Módulo: 
+      <input type="number" id="m" placeholder="(m)" required>
+    </label><br>
+
+    <!-- Botones -->
+    <div class="botones">
+      <button type="submit">Generar</button>
+      <button type="button" onclick="window.location.href='../historial_multiplicar/h_m.html'">
+        📜 Ver Historial
+      </button>
+    </div>
+  </form>
+
+  <div id="resultado"></div>
+
+  <!-- Firebase + Script -->
+  <script type="module" src="multiplicar.js"></script>
+
+  <script>
+    document.querySelectorAll("input[type='number']").forEach(input => {
+      input.addEventListener("click", () => {
+        if (input.value !== "") {
+          input.value = "";
+        }
+      });
+    });
+  </script>
+</body>
+</html>
